@@ -9,7 +9,7 @@ cargo build --release
 ./target/release/cli-todo --help
 ```
 
-## Commands
+## Usage
 
 Create a note:
 
